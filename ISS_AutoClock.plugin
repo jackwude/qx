@@ -1,0 +1,10 @@
+#!name=软通打卡自动点击
+#!desc=配合快捷指令「WeLink自动打卡」使用：进入软通打卡页后，已进入考勤范围才自动点按钮；签退按签到时间+9.5h+5min 判断。手动打开打卡页不受影响。
+#!author=超级大虾
+#!system=iOS,iPadOS
+
+[Script]
+http-response ^https:\/\/ia\.isoftstone\.com\/iac\/app\.html\?.*issauto=[12] script-path=https://raw.githubusercontent.com/jackwude/qx/main/js/iss-auto-clock.js, requires-body=true, timeout=10, tag=软通打卡自动点击
+
+[MITM]
+hostname = ia.isoftstone.com
